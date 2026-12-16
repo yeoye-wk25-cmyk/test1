@@ -1,0 +1,640 @@
+
+:root {
+    --wine: #6c1011;
+    --cream: #fff6c6;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: var(--cream);
+    color: #17130e;
+    font-family: "Kalnia", Georgia, serif;
+}
+.navbar,
+.site-footer {
+    background: var(--wine);
+    color: var(--cream);
+}
+.navbar-brand img {
+    width: 100px;
+    height: auto;
+}
+.navbar .nav-link {
+    color: var(--cream);
+    font-size: 1.1rem;
+}
+.navbar .nav-link {
+    transition: color 0.3s ease;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover,
+.navbar .nav-link:active,
+.navbar .nav-link:focus {
+    color: #c4a477;
+    text-decoration: none;
+}
+.home-hero {
+    min-height: clamp(360px, 54.65vw, 850px);
+    display: grid;
+    place-items: center;
+    padding: 35px 20px;
+    color: #fff8eb;
+    background:
+        linear-gradient(#0002, #0002),
+        url("img/conor-brown-sqkXyyj4WdE-unsplash.jpg") center/cover no-repeat;
+}
+.hero-copy h1 {
+    font-size: clamp(3rem, 7vw, 7rem);
+    line-height: 0.98;
+    margin: 0 auto 18px;
+    font-weight: 500;
+}
+.hero-copy h1 span {
+    display: block;
+}
+.hero-copy h1 span:first-child {
+    text-align: left;
+}
+.hero-copy h1 span:last-child {
+    padding-left: 1.25em;
+}
+.hero-copy p {
+    font-size: clamp(1.15rem, 2.3vw, 2.1rem);
+    margin-bottom: 24px;
+}
+.sunday-btn {
+    background: var(--wine);
+    color: var(--cream);
+    border: 1px solid var(--cream);
+    border-radius: 12px;
+    padding: 0.7em 2.4em;
+    font-size: clamp(1rem, 1.5vw, 1.35rem);
+}
+.sunday-btn:not(.light-btn):hover,
+.sunday-btn:not(.light-btn):focus-visible {
+    background: #fff6c6;
+    color: #6c1011;
+    border-color: #6c1011;
+    transition: all 0.3s ease;
+}
+.light-btn {
+    background: var(--cream);
+    color: var(--wine);
+}
+.story-section {
+    position: relative;
+    padding: clamp(40px, 7vw, 100px) 0;
+    isolation: isolate;
+}
+.story-section::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 51.5%;
+    height: 40%;
+    background: var(--wine);
+}
+.story-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 324/178;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 8px #0004;
+}
+.story-copy {
+    padding-inline: clamp(16px, 3vw, 50px);
+}
+.story-copy h2 {
+    font-size: clamp(2rem, 3.4vw, 3.5rem);
+    margin: 0 0 8px;
+}
+.story-copy p {
+    color: var(--wine);
+    font-size: clamp(1rem, 1.6vw, 1.5rem);
+    line-height: 1.3;
+    margin-bottom: 24px;
+}
+.signature-section {
+    padding-bottom: clamp(45px, 8vw, 110px);
+}
+.signature-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(12px, 3vw, 40px);
+    font-size: clamp(2rem, 4.8vw, 4.5rem);
+    margin: 0;
+}
+.signature-title::before,
+.signature-title::after {
+    content: "";
+    height: 2px;
+    background: #17130e;
+    flex: 1;
+    max-width: 250px;
+}
+.signature-subtitle {
+    color: var(--wine);
+    font-size: clamp(1rem, 1.8vw, 1.6rem);
+    margin: 0 0 22px;
+}
+.signature-card {
+    display: block;
+    color: var(--cream);
+    text-decoration: none;
+    overflow: hidden;
+    border-radius: 20px 20px 0 0;
+    background: var(--wine);
+    box-shadow: 0 4px 6px #0004;
+    height: 100%;
+}
+.signature-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 186/129;
+    object-fit: cover;
+}
+.signature-caption {
+    padding: 12px 8px 16px;
+}
+.signature-caption h3 {
+    font-size: clamp(1.5rem, 2.6vw, 2.5rem);
+    margin: 0;
+}
+.signature-caption p {
+    font-size: clamp(0.85rem, 1.25vw, 1.1rem);
+    margin: 0;
+}
+.moments-section {
+    display: grid;
+    grid-template-columns: 38% 24% 38%;
+    box-shadow: 0 5px 8px #0004;
+}
+.moments-section img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    aspect-ratio: 282/271;
+}
+.moments-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--wine);
+    color: var(--cream);
+    padding: 20px 12px;
+}
+.moments-copy h2 {
+    font-size: clamp(1.6rem, 3.5vw, 3.8rem);
+    margin: 0;
+}
+.moments-copy hr {
+    width: 40%;
+    opacity: 0.8;
+}
+.moments-copy p {
+    font-size: clamp(0.9rem, 1.3vw, 1.25rem);
+}
+.moments-copy .btn {
+    padding: 0.4em 1.8em;
+}
+.booking-section {
+    position: relative;
+    margin: clamp(45px, 8.5vw, 120px) 0;
+    min-height: clamp(250px, 33.5vw, 480px);
+    display: grid;
+    place-items: center;
+    background: var(--wine);
+    color: var(--cream);
+    isolation: isolate;
+    box-shadow: 0 4px 6px #0003;
+    padding: 32px 18%;
+}
+.booking-section::before,
+.booking-section::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 22%;
+    z-index: -1;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.booking-section::before {
+    left: 0;
+    background-image: url("img/coffeebean.png");
+}
+.booking-section::after {
+    right: 0;
+    background-image: url("img/coffeebean2.png");
+}
+.booking-copy h2 {
+    font-size: clamp(2rem, 4.7vw, 4.5rem);
+    margin: 0;
+}
+.booking-copy p {
+    font-size: clamp(1rem, 1.9vw, 1.7rem);
+}
+.booking-copy hr {
+    width: 78%;
+    margin: 24px auto 45px;
+    opacity: 0.8;
+    border-top: 2px solid;
+}
+.site-footer {
+    padding: 45px 0 30px;
+}
+.site-footer .container {
+    max-width: 1100px;
+}
+.site-footer h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin: 0;
+}
+.site-footer a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+.site-footer a:hover {
+    text-decoration: underline;
+}
+.site-footer hr {
+    opacity: 0.7;
+    border-top: 2px solid;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.socials {
+    display: flex;
+    gap: 12px;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 991.98px) {
+    .navbar {
+        position: relative;
+        z-index: 1030;
+    }
+    .navbar-brand img {
+        width: 80px;
+    }
+    .navbar #navigation {
+        position: absolute;
+        top: 100%;
+        right: 3%;
+        width: min(180px, 85vw);
+        background: var(--wine);
+        border-radius: 0 0 14px 14px;
+        text-align: center;
+        overflow: hidden;
+    }
+    .navbar #navigation .navbar-nav {
+        padding: 8px 12px 14px;
+    }
+    .navbar #navigation .nav-link {
+        font-size: 1rem;
+        padding: 7px 0;
+    }
+    .navbar-toggler {
+        border: 0;
+        padding: 0;
+    }
+    .navbar-toggler-icon {
+        width: 36px;
+        height: 36px;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23fff6c6' stroke-width='3' d='M2 6h26M2 15h26M2 24h26'/%3E%3C/svg%3E");
+    }
+    .home-hero {
+        min-height: 54.65vw;
+    }
+    .hero-copy h1 {
+        font-size: 5.5vw;
+    }
+    .hero-copy p {
+        font-size: 2vw;
+        margin-bottom: 4vw;
+    }
+    .sunday-btn {
+        font-size: 1.65vw;
+        padding: 0.65em 2.2em;
+        border-radius: 10px;
+    }
+    .story-section {
+        padding: 6.5vw 0;
+    }
+    .story-section .container {
+        max-width: none;
+        width: 90%;
+    }
+    .story-copy {
+        padding-inline: 3vw;
+    }
+    .story-copy h2 {
+        font-size: 3.5vw;
+    }
+    .story-copy p {
+        font-size: 1.8vw;
+        line-height: 1.3;
+        margin-bottom: 1.5vw;
+    }
+    .signature-section {
+        max-width: none;
+        width: 94%;
+        padding-bottom: 12vw;
+    }
+    .signature-section .row {
+        --bs-gutter-x: 3vw;
+    }
+    .signature-title {
+        font-size: 5.5vw;
+    }
+    .signature-subtitle {
+        font-size: 3vw;
+        color: #17130e;
+        margin-bottom: 4vw;
+    }
+    .signature-card img {
+        aspect-ratio: 1.44;
+    }
+    .signature-caption {
+        padding: 1vw 0.5vw;
+    }
+    .signature-caption h3 {
+        font-size: 2.4vw;
+    }
+    .signature-caption p {
+        font-size: 1.35vw;
+    }
+    .moments-section {
+        grid-template-columns: 1fr 1fr;
+    }
+    .moments-section > img:last-child {
+        display: none;
+    }
+    .moments-section > img:first-child {
+        grid-column: 2;
+        grid-row: 1;
+        aspect-ratio: 235/360;
+    }
+    .moments-copy {
+        grid-column: 1;
+        grid-row: 1;
+        padding: 4vw 2vw;
+    }
+    .moments-copy h2 {
+        font-size: 6.5vw;
+    }
+    .moments-copy p {
+        font-size: 3.1vw;
+    }
+    .moments-copy .btn {
+        font-size: 2.1vw;
+    }
+    .booking-section {
+        margin: 12.5vw 0;
+        min-height: 31.5vw;
+        padding: 3vw 17%;
+    }
+    .booking-section::before,
+    .booking-section::after {
+        width: 22%;
+    }
+    .booking-copy h2 {
+        font-size: 5.5vw;
+    }
+    .booking-copy p {
+        font-size: 2vw;
+        margin: 0;
+    }
+    .booking-copy hr {
+        margin: 2.5vw auto;
+    }
+    .booking-copy .btn {
+        font-size: 1.6vw;
+        padding: 0.65em 1.5em;
+    }
+    .site-footer {
+        padding: 5vw 0 3vw;
+    }
+    .site-footer .container {
+        width: 79%;
+    }
+    .site-footer h2 {
+        font-size: 4.6vw;
+    }
+    .site-footer p,
+    .site-footer h3 {
+        font-size: 2.4vw;
+    }
+    .site-footer a {
+        font-size: 1.8vw;
+        margin-bottom: 1vw;
+    }
+    .footer-bottom {
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+    .footer-bottom small {
+        font-size: 1.25vw;
+    }
+    .socials {
+        font-size: 3.2vw;
+        gap: 1vw;
+    }
+}
+/* Mobile mockup */
+@media (max-width: 575.98px) {
+    .navbar {
+        padding: 5px 0;
+    }
+    .navbar .container-fluid {
+        padding-inline: 18px !important;
+    }
+    .navbar-brand img {
+        width: 42px;
+    }
+    .navbar-toggler-icon {
+        width: 26px;
+        height: 26px;
+    }
+    .navbar #navigation {
+        width: min(150px, 85vw);
+    }
+    .navbar #navigation .nav-link {
+        font-size: 13px;
+        padding: 6px 0;
+    }
+    .home-hero {
+        min-height: 200vw;
+        padding: 20px 12px;
+        background-position: center;
+    }
+    .hero-copy h1 {
+        font-size: 11vw;
+    }
+    .hero-copy p {
+        font-size: 4vw;
+        margin-bottom: 9vw;
+    }
+    .sunday-btn {
+        font-size: 3.3vw;
+        padding: 0.7em 2em;
+    }
+    .story-section {
+        padding: 12vw 0 20vw;
+    }
+    .story-section .container {
+        width: 90%;
+    }
+    .story-section::before {
+        top: 13vw;
+        transform: none;
+        width: 60%;
+        height: 15vw;
+    }
+    .story-image img {
+        width: 60%;
+        border-radius: 10px;
+    }
+    .story-copy {
+        padding-inline: 4vw;
+    }
+    .story-copy h2 {
+        font-size: 9vw;
+    }
+    .story-copy p {
+        font-size: 4.2vw;
+        margin-bottom: 7vw;
+    }
+    .signature-section {
+        width: 100%;
+        padding-inline: 4vw;
+        padding-bottom: 10vw;
+    }
+    .signature-title {
+        font-size: 5.5vw;
+        gap: 4vw;
+    }
+    .signature-subtitle {
+        font-size: 3.8vw;
+        margin-bottom: 8vw;
+    }
+    .signature-section .row {
+        --bs-gutter-y: 12vw;
+    }
+    .signature-card img {
+        aspect-ratio: 1.44;
+    }
+    .signature-caption {
+        padding: 2vw 1vw 3vw;
+    }
+    .signature-caption h3 {
+        font-size: 8vw;
+    }
+    .signature-caption p {
+        font-size: 4vw;
+    }
+    .moments-section {
+        grid-template-columns: 58% 42%;
+    }
+    .moments-section > img:first-child {
+        aspect-ratio: 74/153;
+    }
+    .moments-copy h2 {
+        font-size: 8vw;
+    }
+    .moments-copy p {
+        font-size: 4vw;
+    }
+    .moments-copy .btn {
+        font-size: 3.4vw;
+    }
+    .booking-section {
+        margin: 12vw 0;
+        min-height: 45vw;
+        padding: 4vw 16%;
+    }
+    .booking-copy h2 {
+        font-size: 6vw;
+    }
+    .booking-copy p {
+        font-size: 3vw;
+    }
+    .booking-copy .btn {
+        font-size: 2.8vw;
+        padding: 0.55em 1em;
+    }
+    .booking-copy .gap-3 {
+        gap: 2vw !important;
+    }
+    .site-footer {
+        padding: 10vw 0 5vw;
+    }
+    .site-footer .container {
+        width: 100%;
+        padding-inline: 4vw;
+    }
+    .site-footer h2 {
+        font-size: 8.5vw;
+    }
+    .site-footer p,
+    .site-footer h3 {
+        font-size: 4vw;
+    }
+    .site-footer a {
+        font-size: 3vw;
+        margin-bottom: 2vw;
+    }
+    .footer-bottom small {
+        font-size: 1.7vw;
+    }
+    .socials {
+        font-size: 5vw;
+        gap: 2vw;
+    }
+}
+
+
+.site-footer .socials {
+    display: flex;
+    align-items: center;
+}
+
+.site-footer .socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff6c6;
+    font-size: inherit;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-footer .socials a i {
+    color: inherit;
+}
+
+.site-footer .socials a:hover,
+.site-footer .socials a:focus-visible {
+    color: #c4a477;
+    text-decoration: none;
+}

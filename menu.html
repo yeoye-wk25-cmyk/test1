@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Menu | Sunday Patisserie</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@100..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="menu.css" />
+ </head>
+ <body>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+   <div class="container-fluid px-4 px-lg-5">
+    <a class="navbar-brand" href="homepage.html"><img src="img/sundaylogo.png" alt="Sunday Patisserie" /></a>
+    <button
+     class="navbar-toggler"
+     type="button"
+     data-bs-toggle="collapse"
+     data-bs-target="#navigation"
+     aria-controls="navigation"
+     aria-expanded="false"
+     aria-label="Toggle navigation">
+     <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navigation">
+     <ul class="navbar-nav ms-auto gap-lg-4">
+      <li class="nav-item">
+       <a class="nav-link" href="homepage.html">Home<span class="d-lg-none">page</span></a>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+      <li class="nav-item"><a class="nav-link active" aria-current="page" href="menu.html">Menu</a></li>
+      <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+      <li class="nav-item"><a class="nav-link" href="reservation.html">Reservation</a></li>
+     </ul>
+    </div>
+   </div>
+  </nav>
+  <header class="menu-hero">
+   <div class="hero-copy">
+    <div>
+     <h1>Our Menu</h1>
+     <p>Something Sweet for Every Sunday.</p>
+    </div>
+   </div>
+   <div class="hero-bread" role="img" aria-label="Basket of artisan bread"></div>
+  </header>
+  <main class="container menu-section">
+   <div class="row row-cols-6 g-2 g-lg-4" id="categories" role="group" aria-label="Menu categories"></div>
+   <div class="row row-cols-2 row-cols-sm-3 g-3 gy-4" id="products"></div>
+   <section class="promotion-section" aria-label="Today's promotions">
+    <div
+     id="promotionCarousel"
+     class="carousel slide"
+     data-bs-ride="carousel"
+     data-bs-interval="5000"
+     data-bs-touch="true">
+     <div class="carousel-inner" id="featured"></div>
+     <button class="carousel-control-prev" type="button" data-bs-target="#promotionCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span
+      ><span class="visually-hidden">Previous promotion</span>
+     </button>
+     <button class="carousel-control-next" type="button" data-bs-target="#promotionCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span
+      ><span class="visually-hidden">Next promotion</span>
+     </button>
+    </div>
+    <button class="promotion-pause" type="button" id="promotionPause" aria-pressed="false">Pause slider</button>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container">
+    <div class="text-center">
+     <h2>Sunday Patisserie</h2>
+     <p>A Sweet Sunday, Every Day</p>
+    </div>
+
+    <hr />
+
+    <div class="row justify-content-around">
+     <div class="col-5 col-md-4">
+      <h3>Explore</h3>
+      <a href="homepage.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservation</a>
+     </div>
+
+     <div class="col-5 col-md-4">
+      <h3>Get in Touch</h3>
+
+      <a href="contact.html#location">Location</a>
+      <a href="contact.html#hours">Opening Hours</a>
+
+      <a href="https://www.instagram.com/sund.aypatisserie/" target="_blank" rel="noopener noreferrer"> Instagram </a>
+
+      <a href="contact.html">Contact</a>
+     </div>
+    </div>
+
+    <hr />
+
+    <div class="footer-bottom">
+     <small>©2026 Sunday Patisserie. All Rights Reserved.</small>
+
+     <div class="socials" role="group" aria-label="Social media">
+      <a href="https://www.facebook.com/tarumtkl/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+       <i class="bi bi-facebook"></i>
+      </a>
+
+      <a
+       href="https://www.instagram.com/sund.aypatisserie/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
+       <i class="bi bi-instagram"></i>
+      </a>
+
+      <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+       <i class="bi bi-twitter"></i>
+      </a>
+
+      <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+       <i class="bi bi-pinterest"></i>
+      </a>
+     </div>
+    </div>
+   </div>
+  </footer>
+
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="modalName" aria-hidden="true">
+   <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable menu-dialog">
+    <div class="modal-content product-popup">
+     <div class="modal-body">
+      <button type="button" class="popup-close" data-bs-dismiss="modal" aria-label="Close">×</button>
+      <div class="popup-layout">
+       <div class="popup-image-column">
+        <div class="popup-photo">
+         <img id="modalImage" src="img/espresso.jpg" alt="" /><span class="signature">SIGNATURE</span>
+        </div>
+       </div>
+       <div class="popup-copy">
+        <h2 id="modalName"></h2>
+        <p id="modalSubtitle"></p>
+        <hr />
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <p class="popup-price" id="modalPrice"></p>
+       </div>
+      </div>
+      <p class="popup-footer">SUNDAY PATISSERIE · <span id="modalCategory"></span> COLLECTION</p>
+      <img class="popup-decoration" src="img/coffee-decoration.png" alt="" />
+     </div>
+    </div>
+   </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+   const menu = {
+    Coffee: [
+     [
+      "Americano",
+      "americano.jpg",
+      "9.9",
+      "Dark roasting technique brings out the bold notes of dark chocolate.",
+      "Smooth & Bold Coffee",
+      "Freshly Brewed Americano",
+      "A refreshing black coffee with deep roasted notes and a clean finish."
+     ],
+     [
+      "Mocha",
+      "mocha.jpg",
+      "15.9",
+      "Exquisite cocoa to heighten the coffee’s rich profile.",
+      "Chocolate & Coffee",
+      "Chocolate Mocha",
+      "Rich espresso blended with chocolate and creamy milk."
+     ],
+     [
+      "Iced Latte",
+      "icedlatte.jpg",
+      "13.9",
+      "Freshly roasted beans with smooth creamy milk.",
+      "Smooth & Creamy",
+      "Fresh Iced Latte",
+      "Espresso poured over ice and smooth fresh milk."
+     ],
+     [
+      "Espresso",
+      "espresso.jpg",
+      "9.9",
+      "Dark roasting technique brings out the bold notes of dark chocolate.",
+      "Rich & Bold Coffee",
+      "Freshly Brewed Espresso",
+      "A rich and bold shot of freshly brewed coffee, topped with a smooth golden crema."
+     ],
+     [
+      "Matcha Latte",
+      "Matcha.jpg",
+      "15.9",
+      "Matcha blends harmoniously with the silky sweetness of milk.",
+      "Earthy & Creamy",
+      "Smooth Matcha Latte",
+      "Fragrant matcha blended with silky milk."
+     ],
+     [
+      "Cappuccino",
+      "specialoffer.jpg",
+      "13.9",
+      "A harmonious trifecta of coffee, milk, and milk foam.",
+      "Creamy & Balanced",
+      "Sunday Patisserie Cappuccino",
+      "Creamy milk, and velvety milk foam, this cappuccino offers a balanced and luxurious treat."
+     ]
+    ],
+
+    Tea: [
+     [
+      "English Breakfast Tea",
+      "England.png",
+      "9.9",
+      "A classic black tea with a rich and refreshing taste.",
+      "Classic & Refreshing",
+      "English Breakfast Tea",
+      "A traditional blend of black tea with a full-bodied flavour and a smooth finish."
+     ],
+
+     [
+      "Earl Grey",
+      "Screenshot 2026-12-15 033617.png",
+      "10.9",
+      "Fragrant black tea infused with bergamot.",
+      "Fragrant & Elegant",
+      "Classic Earl Grey",
+      "A delicate combination of black tea and aromatic bergamot citrus."
+     ],
+
+     [
+      "Chamomile Tea",
+      "juhua.jpg",
+      "11.9",
+      "A gentle floral tea with a naturally sweet aroma.",
+      "Soft & Floral",
+      "Relaxing Chamomile Tea",
+      "A comforting herbal infusion with delicate floral notes."
+     ],
+
+     [
+      "Jasmine Tea",
+      "jasmine.jpg",
+      "10.9",
+      "Refreshing green tea with fragrant jasmine blossoms.",
+      "Light & Aromatic",
+      "Fragrant Jasmine Tea",
+      "A smooth green tea infused with the delicate fragrance of jasmine flowers."
+     ],
+
+     [
+      "Peach Tea",
+      "peach.png",
+      "12.9",
+      "A refreshing blend of tea and sweet peach.",
+      "Sweet & Fruity",
+      "Refreshing Peach Tea",
+      "A chilled tea blended with sweet peach flavours for a refreshing experience."
+     ],
+
+     [
+      "Lemon Tea",
+      "lemon.jpg",
+      "10.9",
+      "Fresh lemon paired with a smooth tea blend.",
+      "Fresh & Citrusy",
+      "Fresh Lemon Tea",
+      "A refreshing combination of brewed tea and tangy lemon."
+     ]
+    ],
+
+    Cakes: [
+     [
+      "Strawberry Shortcake",
+      "strawberry.jpg",
+      "16.9",
+      "Soft sponge cake layered with cream and strawberries.",
+      "Light & Fruity",
+      "Strawberry Shortcake",
+      "Fluffy vanilla sponge layered with fresh strawberries and delicate whipped cream."
+     ],
+
+     [
+      "Chocolate Cake",
+      "Choco.png",
+      "18.9",
+      "Rich chocolate cake with smooth chocolate frosting.",
+      "Rich & Chocolatey",
+      "Classic Chocolate Cake",
+      "Layers of moist chocolate sponge covered with silky chocolate frosting."
+     ],
+
+     [
+      "Basque Cheesecake",
+      "cheesecake.png",
+      "18.9",
+      "Creamy cheesecake with a caramelised golden top.",
+      "Creamy & Caramelised",
+      "Burnt Basque Cheesecake",
+      "A rich and creamy cheesecake with a beautifully caramelised surface and soft centre."
+     ],
+
+     [
+      "Matcha Cake",
+      "matchacake.png",
+      "18.9",
+      "Delicate matcha sponge layered with smooth cream.",
+      "Earthy & Creamy",
+      "Japanese Matcha Cake",
+      "Soft matcha sponge paired with light cream and fragrant green tea flavours."
+     ],
+
+     [
+      "Red Velvet Cake",
+      "redvelvet.png",
+      "16.9",
+      "Velvety cocoa sponge with cream cheese frosting.",
+      "Smooth & Velvety",
+      "Classic Red Velvet Cake",
+      "A soft red velvet sponge layered with rich and tangy cream cheese frosting."
+     ],
+
+     [
+      "Tiramisu",
+      "tiramisu.png",
+      "18.9",
+      "Coffee-soaked layers with creamy mascarpone.",
+      "Rich & Delicate",
+      "Classic Tiramisu",
+      "Delicate coffee-soaked sponge layered with mascarpone cream and dusted with cocoa."
+     ]
+    ],
+
+    Bread: [
+     [
+      "Butter Croissant",
+      "croissant.jpg",
+      "8.9",
+      "Golden and flaky layers with a buttery centre.",
+      "Flaky & Buttery",
+      "Classic Butter Croissant",
+      "A freshly baked croissant with delicate crispy layers and a soft buttery interior."
+     ],
+
+     [
+      "Sourdough",
+      "sourdough.jpg",
+      "14.9",
+      "Artisan bread with a crisp crust and soft centre.",
+      "Rustic & Fresh",
+      "Artisan Sourdough",
+      "Slow-fermented bread with a golden crust and a naturally tangy flavour."
+     ],
+
+     [
+      "French Baguette",
+      "baguette.jpg",
+      "9.9",
+      "Traditional French bread with a crispy crust.",
+      "Crispy & Classic",
+      "French Baguette",
+      "A classic French loaf with a crisp golden crust and a light, airy centre."
+     ],
+
+     [
+      "Brioche",
+      "brioche.jpg",
+      "10.9",
+      "Soft and fluffy bread with a rich buttery taste.",
+      "Soft & Buttery",
+      "Classic Brioche",
+      "A tender French-style bread enriched with butter and eggs."
+     ],
+
+     [
+      "Cinnamon Roll",
+      "cinnamon.jpg",
+      "11.9",
+      "Soft bread swirled with sweet cinnamon filling.",
+      "Sweet & Aromatic",
+      "Fresh Cinnamon Roll",
+      "A fluffy baked roll filled with cinnamon sugar and finished with a sweet glaze."
+     ],
+
+     [
+      "Garlic Bread",
+      "garlic.jpg",
+      "8.9",
+      "Toasted bread with fragrant garlic butter.",
+      "Crispy & Savoury",
+      "Classic Garlic Bread",
+      "Golden toasted bread generously spread with aromatic garlic butter and herbs."
+     ]
+    ],
+
+    Sandwiches: [
+     [
+      "Chicken Sandwich",
+      "chicken.jpg",
+      "15.9",
+      "Tender chicken with fresh vegetables and creamy dressing.",
+      "Fresh & Savoury",
+      "Classic Chicken Sandwich",
+      "Tender chicken layered with crisp lettuce, fresh vegetables and creamy dressing."
+     ],
+
+     [
+      "Tuna Sandwich",
+      "tuna.jpg",
+      "14.9",
+      "Creamy tuna filling with crisp lettuce.",
+      "Creamy & Fresh",
+      "Classic Tuna Sandwich",
+      "A delicious tuna filling paired with fresh lettuce and soft bread."
+     ],
+
+     [
+      "Egg Mayo Sandwich",
+      "eggmayo.jpg",
+      "12.9",
+      "Creamy egg mayonnaise between soft bread.",
+      "Soft & Creamy",
+      "Egg Mayo Sandwich",
+      "Chopped eggs blended with smooth mayonnaise and served between slices of bread."
+     ],
+
+     [
+      "Grilled Cheese",
+      "cheese.jpg",
+      "13.9",
+      "Golden toasted bread filled with melted cheese.",
+      "Cheesy & Crispy",
+      "Classic Grilled Cheese",
+      "Crispy toasted bread filled with warm and perfectly melted cheese."
+     ],
+
+     [
+      "Smoked Salmon Sandwich",
+      "salmon.jpg",
+      "19.9",
+      "Smoked salmon paired with cream cheese and greens.",
+      "Fresh & Delicate",
+      "Smoked Salmon Sandwich",
+      "Delicate smoked salmon layered with cream cheese and fresh vegetables."
+     ],
+
+     [
+      "Avocado Sandwich",
+      "avocado.jpg",
+      "16.9",
+      "Creamy avocado with fresh and crunchy vegetables.",
+      "Fresh & Creamy",
+      "Fresh Avocado Sandwich",
+      "Smooth avocado paired with crisp vegetables and freshly prepared bread."
+     ]
+    ],
+
+    Patisserie: [
+     [
+      "Macarons",
+      "macaroni.jpg",
+      "12.9",
+      "Delicate almond shells with smooth sweet fillings.",
+      "Delicate & Sweet",
+      "French Macarons",
+      "Colourful French almond pastries with crisp shells and soft, flavourful fillings."
+     ],
+
+     [
+      "Chocolate Eclair",
+      "eclaire.jpg",
+      "11.9",
+      "Light choux pastry filled with chocolate cream.",
+      "Rich & Delicate",
+      "Chocolate Eclair",
+      "An elegant choux pastry filled with smooth cream and topped with chocolate glaze."
+     ],
+
+     [
+      "Fruit Tart",
+      "tart.jpg",
+      "14.9",
+      "Buttery tart shell filled with cream and fresh fruits.",
+      "Fresh & Fruity",
+      "Seasonal Fruit Tart",
+      "A crisp buttery pastry shell filled with smooth custard and colourful fresh fruits."
+     ],
+
+     [
+      "Madeleines",
+      "Madeleines.jpg",
+      "9.9",
+      "Soft French sponge cakes with a buttery aroma.",
+      "Soft & Buttery",
+      "Classic French Madeleines",
+      "Delicate shell-shaped sponge cakes with a light texture and buttery flavour."
+     ],
+
+     [
+      "Cream Puff",
+      "puff.jpg",
+      "10.9",
+      "Light pastry filled with smooth vanilla cream.",
+      "Light & Creamy",
+      "Vanilla Cream Puff",
+      "Airy choux pastry filled with delicate and silky vanilla cream."
+     ],
+
+     [
+      "Mille Feuille",
+      "feuille.jpg",
+      "15.9",
+      "Crispy pastry layers with smooth vanilla cream.",
+      "Flaky & Elegant",
+      "Classic Mille Feuille",
+      "Delicate layers of golden puff pastry filled with smooth vanilla pastry cream."
+     ]
+    ]
+   };
+   const categories = document.querySelector("#categories");
+   const products = document.querySelector("#products");
+   const featured = document.querySelector("#featured");
+   let currentCategory = "Coffee";
+   function renderMenu(category) {
+    currentCategory = category;
+    categories.innerHTML = Object.keys(menu)
+     .map(
+      (name) =>
+       `<div class="col"><button type="button" class="category-button ${name === category ? "selected" : ""}" aria-pressed="${name === category}" data-category="${name}">${name}</button></div>`
+     )
+     .join("");
+    products.innerHTML = menu[category]
+     .map(
+      (item, index) =>
+       `<div class="col product-cell"><button type="button" class="product-card" data-product="${index}" data-bs-toggle="modal" data-bs-target="#productModal"><img src="img/${item[1]}" alt="${item[0]}"><h2>${item[0]}</h2><p>${item[3]}</p><span class="price">[RM${item[2]}]</span></button></div>`
+     )
+     .join("");
+    if (!menu[category].length) products.innerHTML = '<p class="col-12 w-100 text-center py-5">Menu coming soon.</p>';
+   }
+   categories.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-category]");
+    if (button) renderMenu(button.dataset.category);
+   });
+   document.querySelector("#productModal").addEventListener("show.bs.modal", (event) => {
+    const category = event.relatedTarget.dataset.category || currentCategory;
+    const item = menu[category][Number(event.relatedTarget.dataset.product)];
+    document.querySelector("#modalImage").src = "img/" + item[1];
+    document.querySelector("#modalImage").alt = item[0];
+    ["modalName", "modalSubtitle", "modalTitle", "modalDescription", "modalPrice", "modalCategory"].forEach(
+     (id, i) =>
+      (document.getElementById(id).textContent = [
+       item[0],
+       item[4],
+       item[5],
+       item[6],
+       "[RM " + item[2] + "]",
+       category.toUpperCase()
+      ][i])
+    );
+   });
+
+   featured.innerHTML = [5, 1, 0]
+    .map((index, i) => {
+     const item = menu.Coffee[index];
+     return `<div class="carousel-item ${i === 0 ? "active" : ""}"><div class="featured row g-0"><div class="col-6"><img src="img/${item[1]}" alt="${item[0]}"></div><div class="col-6 featured-copy"><h2>Sunday Patisserie ${item[0]}</h2><p>${item[6]}</p><button class="price" type="button" data-category="Coffee" data-product="${index}" data-bs-toggle="modal" data-bs-target="#productModal">[RM${item[2]}]</button></div></div></div>`;
+    })
+    .join("");
+   const slider = bootstrap.Carousel.getOrCreateInstance("#promotionCarousel");
+   document.querySelector("#promotionPause").addEventListener("click", (e) => {
+    const paused = e.currentTarget.getAttribute("aria-pressed") === "true";
+    if (paused) slider.cycle();
+    else slider.pause();
+    e.currentTarget.setAttribute("aria-pressed", String(!paused));
+    e.currentTarget.textContent = paused ? "Pause slider" : "Play slider";
+   });
+   renderMenu("Coffee");
+  </script>
+ </body>
+</html>

@@ -1,0 +1,687 @@
+
+:root {
+    --wine: #6c1011;
+    --cream: #fff6c6;
+    --gold: #c4a477;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: #17130e;
+    font-family: "Kalnia", Georgia, serif;
+}
+
+
+
+.navbar {
+    position: relative;
+    z-index: 1030;
+    background: var(--wine);
+    color: var(--cream);
+}
+
+.navbar-brand img {
+    width: 100px;
+    height: auto;
+}
+
+.navbar .nav-link {
+    color: var(--cream);
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover,
+.navbar .nav-link:active,
+.navbar .nav-link:focus {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+.navbar-toggler {
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23fff6c6' stroke-width='3' stroke-linecap='round' d='M2 6h26M2 15h26M2 24h26'/%3E%3C/svg%3E");
+}
+
+
+
+.about-hero {
+    position: relative;
+    width: 100%;
+    min-height: clamp(220px, 54vw, 760px);
+
+    display: flex;
+    align-items: center;
+
+    padding: 5.6vw;
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.65) 0%,
+            rgba(0, 0, 0, 0.45) 40%,
+            rgba(0, 0, 0, 0.15) 60%,
+            rgba(0, 0, 0, 0) 80%
+        ),
+        url("img/about.png") center / cover no-repeat;
+
+    color: #fff6e5;
+    box-shadow: 0 5px 10px #0003;
+}
+
+.hero-text {
+    width: 100%;
+    max-width: 80%;
+}
+
+.hero-text h1 {
+    font-size: clamp(2rem, 7vw, 6.5rem);
+    line-height: 1.15;
+    margin: 0;
+}
+
+.hero-text p {
+    font-size: clamp(0.8rem, 1.8vw, 1.5rem);
+    line-height: 1.4;
+    margin: 8px 0 0;
+}
+
+
+
+.about-content {
+    padding-top: clamp(30px, 7vw, 95px);
+    padding-bottom: clamp(30px, 5vw, 70px);
+}
+
+.section-photo {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: clamp(9px, 1.6vw, 22px);
+    box-shadow: 0 4px 5px #0003;
+}
+
+h2 {
+    font-size: clamp(2rem, 4.6vw, 4rem);
+    line-height: 1.1;
+}
+
+
+
+.story .section-photo {
+    aspect-ratio: 184 / 140;
+}
+
+.story-copy {
+    padding-inline: clamp(12px, 3vw, 48px);
+}
+
+.story-copy p {
+    font-size: clamp(1.05rem, 2.1vw, 1.8rem);
+    line-height: 1.35;
+    margin: 24px 0 0;
+}
+
+
+
+.philosophy {
+    margin-top: clamp(32px, 5vw, 70px);
+}
+
+.philosophy h2 {
+    margin-bottom: clamp(20px, 3vw, 40px);
+}
+
+.philosophy img {
+    aspect-ratio: 116 / 110;
+}
+
+.philosophy h3 {
+    font-size: clamp(1.2rem, 2.6vw, 2rem);
+    margin: 12px 0 4px;
+}
+
+.philosophy p {
+    color: var(--wine);
+    font-size: clamp(0.95rem, 1.65vw, 1.3rem);
+    line-height: 1.3;
+    margin: 0;
+}
+
+
+
+.belief {
+    margin-top: clamp(32px, 6vw, 80px);
+    min-height: clamp(160px, 29vw, 400px);
+
+    border-radius: 20px;
+    box-shadow: 0 4px 5px #0003;
+
+    display: flex;
+    align-items: center;
+
+    padding: 6%;
+    color: var(--wine);
+
+    background:
+        #e4d9cd
+        url("img/dececf10cc468fd91968d592f4f5e988.jpg")
+        center / cover no-repeat;
+}
+
+.belief div {
+    max-width: 58%;
+}
+
+.belief h2 {
+    font-size: clamp(1.5rem, 3.5vw, 3rem);
+    margin: 0;
+}
+
+.belief p {
+    font-size: clamp(0.95rem, 2vw, 1.6rem);
+    margin: 4px 0 0;
+}
+
+
+.timeline-heading {
+    background: var(--wine);
+    color: var(--cream);
+    padding: clamp(22px, 3vw, 44px) 12px;
+}
+
+.timeline-heading h2,
+.timeline-heading p {
+    margin: 0;
+}
+
+.timeline-heading p {
+    font-size: clamp(0.95rem, 1.7vw, 1.4rem);
+}
+
+.timeline-wrap {
+    padding-top: clamp(40px, 6vw, 90px);
+    padding-bottom: clamp(40px, 6vw, 90px);
+}
+
+.timeline {
+    list-style: none;
+    position: relative;
+    border-left: 2px solid var(--wine);
+    margin: 0 0 0 3%;
+    padding: 20px 0 20px 8%;
+}
+
+.timeline::before,
+.timeline::after {
+    content: "";
+    position: absolute;
+    left: -7px;
+    width: 12px;
+    height: 12px;
+    background: var(--wine);
+    border-radius: 50%;
+}
+
+.timeline::before {
+    top: 0;
+}
+
+.timeline::after {
+    bottom: 0;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: clamp(35px, 6vw, 80px);
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    right: calc(100% + 14px);
+    top: 24px;
+    width: calc(8vw - 14px);
+    max-width: 90px;
+    height: 2px;
+    background: var(--wine);
+}
+
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    right: calc(100% + 10px);
+    top: 20px;
+    width: 10px;
+    height: 10px;
+    background: var(--wine);
+    border-radius: 50%;
+}
+
+.timeline-item h3 {
+    font-size: clamp(1.6rem, 3.5vw, 3rem);
+    margin: 0;
+}
+
+.timeline-item p {
+    font-size: clamp(1rem, 2.1vw, 1.65rem);
+    line-height: 1.3;
+    margin: 16px 0 0;
+}
+
+.timeline-item .year {
+    margin: 0 0 18px;
+}
+
+.timeline-item img {
+    width: 88%;
+    aspect-ratio: 279 / 142;
+}
+
+
+
+.site-footer {
+    background: var(--wine);
+    color: var(--cream);
+    padding: 45px 0 30px;
+}
+
+.site-footer .container {
+    max-width: 1100px;
+}
+
+.site-footer h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin: 0;
+}
+
+.site-footer p {
+    margin: 5px 0 0;
+}
+
+.site-footer h3 {
+    margin-bottom: 14px;
+}
+
+.site-footer a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: var(--gold);
+}
+
+.site-footer hr {
+    opacity: 0.7;
+    border-top: 2px solid;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.5rem;
+}
+
+.site-footer .socials a {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+    text-decoration: none;
+}
+
+.site-footer .socials i {
+    color: var(--cream);
+    transition: color 0.3s ease;
+}
+
+.site-footer .socials a:hover i {
+    color: var(--gold);
+}
+
+
+@media (max-width: 991.98px) {
+
+    /* Navigation */
+
+    .navbar-brand img {
+        width: 80px;
+    }
+
+    .navbar #navigation {
+        position: absolute;
+        top: 100%;
+        right: 3%;
+        width: min(180px, 85vw);
+
+        background: var(--wine);
+        border-radius: 0 0 14px 14px;
+
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .navbar #navigation .navbar-nav {
+        padding: 8px 12px 14px;
+    }
+
+    .navbar #navigation .nav-link {
+        font-size: 16px;
+        padding: 7px 0;
+    }
+
+    .navbar-toggler-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+
+
+    .about-hero {
+        min-height: 54vw;
+        padding: 5.6vw;
+    }
+
+    .hero-text h1 {
+        font-size: 7.5vw;
+    }
+
+    .hero-text p {
+        font-size: 2.3vw;
+    }
+
+
+
+    .philosophy article {
+        display: grid;
+        grid-template-columns: 45% 1fr;
+        grid-template-rows: auto 1fr;
+        gap: 12px 16px;
+        align-items: center;
+    }
+
+    .philosophy article .section-photo {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .philosophy article h3 {
+        grid-column: 2;
+        grid-row: 1;
+        margin: 0;
+    }
+
+    .philosophy article p {
+        grid-column: 2;
+        grid-row: 2;
+        margin: 0;
+    }
+
+
+
+    .site-footer {
+        padding: 5vw 0 3vw;
+    }
+
+    .site-footer .container {
+        width: 79%;
+    }
+
+    .site-footer h2 {
+        font-size: 4.6vw;
+    }
+
+    .site-footer p,
+    .site-footer h3 {
+        font-size: 2.4vw;
+    }
+
+    .site-footer a {
+        font-size: 1.8vw;
+        margin-bottom: 1vw;
+    }
+
+    .footer-bottom {
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .footer-bottom small {
+        font-size: 1.25vw;
+    }
+
+    .site-footer .socials,
+    .site-footer .socials a {
+        font-size: 3.2vw;
+    }
+
+    .socials {
+        gap: 1vw;
+    }
+}
+
+
+
+
+@media (max-width: 575.98px) {
+
+  
+
+    .navbar {
+        padding: 5px 0;
+    }
+
+    .navbar .container-fluid {
+        padding-inline: 18px !important;
+    }
+
+    .navbar-brand img {
+        width: 42px;
+    }
+
+    .navbar-toggler-icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .navbar #navigation {
+        width: min(150px, 85vw);
+    }
+
+    .navbar #navigation .navbar-nav {
+        padding: 6px 10px 10px;
+    }
+
+    .navbar #navigation .nav-link {
+        font-size: 13px;
+        padding: 6px 0;
+    }
+
+
+
+    .about-hero {
+        min-height: 54vw;
+        padding: 6vw;
+    }
+
+    .hero-text {
+        max-width: 80%;
+    }
+
+    .hero-text h1 {
+        font-size: 8vw;
+        line-height: 1.15;
+    }
+
+    .hero-text p {
+        font-size: 2.8vw;
+        margin-top: 5px;
+    }
+
+
+  
+
+    .about-content,
+    .timeline-wrap {
+        padding-inline: 24px;
+    }
+
+
+   
+
+    .philosophy article {
+        grid-template-columns: 45% 1fr;
+        gap: 8px 12px;
+        margin-bottom: 14px;
+    }
+
+    .philosophy article .section-photo {
+        width: 100%;
+        height: 130px;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+
+  
+
+    .belief {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .belief div {
+        max-width: 65%;
+    }
+
+
+  
+
+    .timeline {
+        padding-left: 30px;
+    }
+
+    .timeline-item::before {
+        width: 16px;
+    }
+
+    .timeline-item img {
+        width: 100%;
+    }
+
+
+    .site-footer {
+        padding: 25px 0 18px;
+    }
+
+    .site-footer .container {
+        width: 100%;
+        padding-inline: 18px;
+    }
+
+    .site-footer h2 {
+        font-size: 7vw;
+        margin-bottom: 4px;
+    }
+
+    .site-footer p {
+        font-size: 3.2vw;
+        margin-bottom: 0;
+    }
+
+    .site-footer h3 {
+        font-size: 3.8vw;
+        margin-bottom: 10px;
+    }
+
+    .site-footer a {
+        font-size: 3vw;
+        margin-bottom: 6px;
+    }
+
+    .site-footer hr {
+        margin: 16px 0;
+    }
+
+    .footer-bottom {
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .footer-bottom small {
+        font-size: 2vw;
+    }
+
+    .site-footer .socials,
+    .site-footer .socials a {
+        font-size: 4.5vw;
+    }
+
+    .socials {
+        gap: 7px;
+    }
+}
+
+.site-footer .socials {
+    display: flex;
+    align-items: center;
+}
+
+.site-footer .socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff6c6;
+    font-size: inherit;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-footer .socials a i {
+    color: inherit;
+}
+
+.site-footer .socials a:hover,
+.site-footer .socials a:focus-visible {
+    color: #c4a477;
+    text-decoration: none;
+}

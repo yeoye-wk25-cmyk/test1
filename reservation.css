@@ -1,0 +1,555 @@
+:root {
+    --wine: #6c1011;
+    --cream: #fff6c6;
+    --blue: #cde2e7;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: var(--wine);
+    color: #fff8eb;
+    font-family: "Kalnia", Georgia, serif;
+}
+.navbar,
+.site-footer {
+    background: var(--wine);
+    color: var(--cream);
+}
+.navbar-brand img {
+    width: 100px;
+    height: auto;
+}
+.navbar .nav-link {
+    color: var(--cream);
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover,
+.navbar .nav-link:active,
+.navbar .nav-link:focus {
+    color: #c4a477;
+    text-decoration: none;
+}
+.reservation-banner {
+    height: clamp(70px, 9.5vw, 150px);
+    background-position: center;
+    background-size: cover;
+}
+.top-banner {
+    background-image: url("img/reserve.png");
+}
+.bottom-banner {
+    background-image: url("img/reserve.png");
+}
+.reservation-section {
+    padding: clamp(30px, 3.5vw, 55px) 0 clamp(45px, 5.7vw, 90px);
+}
+.reservation-inner {
+    width: 61%;
+    max-width: 1050px;
+    margin: auto;
+}
+h1 {
+    text-align: center;
+    font-size: clamp(2.8rem, 6.5vw, 6rem);
+    margin: 0 0 clamp(25px, 3vw, 48px);
+    line-height: 1.15;
+}
+.form-label,
+legend {
+    font-size: clamp(1.15rem, 1.8vw, 1.7rem);
+    margin: 0;
+}
+.form-control,
+.form-select {
+    min-width: 0;
+    width: 100%;
+    min-height: clamp(46px, 4.5vw, 68px);
+    border: 0;
+    border-radius: 14px;
+    background-color: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+}
+.reservation-inner hr {
+    margin: clamp(28px, 3.9vw, 60px) 0 clamp(24px, 3vw, 45px);
+    border-top: 2px solid #fff8eb;
+    opacity: 1;
+}
+.slot {
+    width: 100%;
+    min-height: clamp(42px, 3.9vw, 60px);
+    border: 1.5px solid #231710;
+    border-radius: 14px;
+    background: var(--cream);
+    color: #17130e;
+    font: inherit;
+    font-size: clamp(0.8rem, 1.2vw, 1.15rem);
+    padding: 5px;
+}
+.slot:disabled {
+    background: #bfbb94;
+    cursor: not-allowed;
+}
+.slot:not(:disabled):hover,
+.slot[aria-pressed="true"] {
+    background: var(--blue);
+}
+.slot:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 2px;
+}
+.confirm-button {
+    display: block;
+    width: 50%;
+    min-height: clamp(42px, 3.9vw, 60px);
+    margin: clamp(28px, 3.3vw, 50px) auto 0;
+    background: var(--blue);
+    color: var(--wine);
+    border: 2px solid white;
+    border-radius: 14px;
+    font-size: clamp(1.15rem, 1.8vw, 1.7rem);
+}
+.confirm-button:hover {
+    background: var(--cream);
+    color: var(--wine);
+    border-color: white;
+}
+.booking-popup {
+    background: var(--blue);
+    color: var(--wine);
+    border-radius: 20px;
+}
+.booking-popup .modal-title {
+    font-size: clamp(1.5rem, 4vw, 2rem);
+}
+.site-footer {
+    padding: clamp(35px, 4.8vw, 75px) 0 30px;
+}
+.site-footer .container {
+    width: 79%;
+    max-width: 1200px;
+}
+.site-footer h2 {
+    font-size: clamp(2rem, 4.5vw, 4.2rem);
+    margin: 0;
+}
+.site-footer p {
+    font-size: clamp(1rem, 1.8vw, 1.6rem);
+}
+.site-footer h3 {
+    font-size: clamp(1.3rem, 2.3vw, 2.1rem);
+}
+.site-footer a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: clamp(1rem, 1.5vw, 1.35rem);
+}
+.site-footer a:hover {
+    text-decoration: underline;
+}
+.site-footer hr {
+    opacity: 1;
+    border-top: 2px solid;
+    margin: 30px 0;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.socials {
+    display: flex;
+    gap: 12px;
+    font-size: clamp(1.5rem, 2.6vw, 2.5rem);
+}
+
+@media (max-width: 991.98px) {
+    .reservation-inner {
+        width: 75%;
+    }
+    .navbar-brand img {
+        width: 80px;
+    }
+}
+@media (max-width: 575.98px) {
+    .navbar {
+        padding: 5px 0;
+    }
+    .navbar .container-fluid {
+        padding-left: 18px !important;
+        padding-right: 18px !important;
+    }
+    .navbar-brand img {
+        width: 42px;
+    }
+    .navbar-toggler {
+        border: none;
+        padding: 0;
+    }
+    .navbar-toggler-icon {
+        width: 26px;
+        height: 26px;
+    }
+    .navbar .nav-link {
+        font-size: 14px;
+    }
+    .reservation-banner {
+        height: 9.5vw;
+        min-height: 0;
+    }
+    .reservation-section {
+        padding: 12px 0 22px;
+    }
+    .reservation-inner {
+        width: 61%;
+    }
+    .reservation-inner h1 {
+        font-size: 6.5vw;
+        margin-bottom: 12px;
+        line-height: 1.2;
+    }
+    .booking-fields {
+        --bs-gutter-x: 5px;
+        --bs-gutter-y: 0;
+    }
+    .form-label,
+    legend {
+        font-size: 1.8vw;
+        margin-bottom: 2px;
+    }
+    .booking-fields .form-control,
+    .booking-fields .form-select {
+        min-height: 0;
+        height: 4.5vw;
+        border-radius: 5px;
+        font-size: 2vw;
+        padding: 0 3px;
+    }
+    .booking-fields .form-select {
+        background-image: none;
+    }
+    .reservation-inner hr {
+        margin: 3.9vw 0 3vw;
+        border-top: 1px solid #fff8eb;
+    }
+    #slots {
+        --bs-gutter-x: 3px;
+        --bs-gutter-y: 3px;
+    }
+    .slot {
+        min-height: 3.9vw;
+        border-radius: 5px;
+        border-width: 1px;
+        font-size: 1.45vw;
+        padding: 2px 0;
+        white-space: nowrap;
+    }
+    .reservation-inner .confirm-button {
+        width: 50%;
+        min-height: 3.9vw;
+        margin: 3.3vw auto 0;
+        padding: 1px 0;
+        border-radius: 5px;
+        border-width: 1px;
+        font-size: 2.2vw;
+    }
+    .site-footer {
+        padding: 35px 0 18px;
+    }
+    .site-footer .container {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .site-footer h2 {
+        font-size: clamp(24px, 8.5vw, 40px);
+    }
+    .site-footer p {
+        font-size: 4vw;
+        margin-bottom: 0;
+    }
+    .site-footer h3 {
+        font-size: 4.2vw;
+        margin-bottom: 15px;
+    }
+    .site-footer a {
+        font-size: 2.8vw;
+        margin-bottom: 8px;
+    }
+    .site-footer hr {
+        margin: 20px 0;
+        border-top-width: 2px;
+    }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+    .footer-bottom small {
+        font-size: 1.4vw;
+    }
+    .socials {
+        font-size: 5vw;
+        gap: 9px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .navbar {
+        position: relative;
+        z-index: 1030;
+    }
+    .navbar #navigation {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: min(220px, 85vw);
+        background: var(--wine);
+        border-radius: 0 0 14px 14px;
+        text-align: center;
+    }
+    .navbar #navigation .navbar-nav {
+        padding: 10px 16px 18px;
+    }
+    .navbar #navigation .nav-link {
+        font-size: 1.15rem;
+        padding: 9px 0;
+    }
+    .navbar-toggler {
+        border: 0;
+    }
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23fff6c6' stroke-width='3' d='M2 6h26M2 15h26M2 24h26'/%3E%3C/svg%3E");
+    }
+}
+
+
+@media (max-width: 991.98px) {
+
+    .navbar {
+        position: relative;
+        z-index: 1030;
+    }
+
+    .navbar #navigation {
+        position: absolute;
+        top: 100%;
+        right: 3%;
+        width: min(180px, 85vw);
+        background: #6c1011;
+        border-radius: 0 0 14px 14px;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .navbar #navigation .navbar-nav {
+        padding: 8px 12px 14px;
+    }
+
+    .navbar #navigation .nav-link {
+        font-size: 16px;
+        padding: 7px 0;
+    }
+
+    .navbar-toggler {
+        border: none;
+        padding: 0;
+        box-shadow: none;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: none;
+    }
+}
+
+
+@media (max-width: 575.98px) {
+
+   
+
+    .navbar {
+        padding: 5px 0;
+    }
+
+    .navbar-brand img {
+        width: 42px;
+    }
+
+    .navbar-toggler-icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .navbar #navigation {
+        width: min(150px, 85vw);
+    }
+
+    .navbar #navigation .navbar-nav {
+        padding: 6px 10px 10px;
+    }
+
+    .navbar #navigation .nav-link {
+        font-size: 13px;
+        padding: 6px 0;
+    }
+
+
+    .reservation-banner {
+        height: 12vw;
+    }
+
+
+    .reservation-section {
+        padding: 28px 0 35px;
+    }
+
+    .reservation-inner {
+        width: 88%;
+        max-width: none;
+        margin: 0 auto;
+    }
+
+    .reservation-inner h1 {
+        font-size: 9vw;
+        margin-bottom: 25px;
+        line-height: 1.2;
+    }
+
+
+    .booking-fields {
+        --bs-gutter-x: 8px;
+        --bs-gutter-y: 8px;
+    }
+
+    .reservation-inner .form-label,
+    .reservation-inner legend {
+        font-size: 13px;
+        margin-bottom: 5px;
+    }
+
+    .booking-fields .form-control,
+    .booking-fields .form-select {
+        width: 100%;
+        min-height: 36px;
+        height: 36px;
+        font-size: 11px;
+        border-radius: 7px;
+        padding: 4px 6px;
+    }
+
+    .reservation-inner hr {
+        margin: 22px 0 18px;
+    }
+
+
+    #slots {
+        --bs-gutter-x: 6px;
+        --bs-gutter-y: 8px;
+    }
+
+    .slot {
+        width: 100%;
+        min-height: 36px;
+        font-size: 10px;
+        border-radius: 7px;
+        padding: 4px 2px;
+        white-space: normal;
+    }
+
+
+    .reservation-inner .confirm-button {
+        width: 60%;
+        min-height: 38px;
+        margin: 25px auto 0;
+        font-size: 16px;
+        border-radius: 8px;
+    }
+
+
+    .site-footer {
+        padding: 25px 0 18px;
+    }
+
+    .site-footer .container {
+        width: 100%;
+        padding-inline: 18px;
+    }
+
+    .site-footer h2 {
+        font-size: 7vw;
+        margin-bottom: 4px;
+    }
+
+    .site-footer p {
+        font-size: 3.2vw;
+        margin-bottom: 0;
+    }
+
+    .site-footer h3 {
+        font-size: 3.8vw;
+        margin-bottom: 10px;
+    }
+
+    .site-footer a {
+        font-size: 3vw;
+        margin-bottom: 6px;
+    }
+
+    .site-footer hr {
+        margin: 16px 0;
+    }
+
+    .footer-bottom {
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .footer-bottom small {
+        font-size: 2vw;
+    }
+
+    .site-footer .socials {
+        font-size: 4.5vw;
+        gap: 7px;
+    }
+}
+
+.site-footer .socials {
+    display: flex;
+    align-items: center;
+}
+
+.site-footer .socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff6c6;
+    font-size: inherit;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-footer .socials a i {
+    color: inherit;
+}
+
+.site-footer .socials a:hover,
+.site-footer .socials a:focus-visible {
+    color: #c4a477;
+    text-decoration: none;
+}
